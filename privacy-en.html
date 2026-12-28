@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MASROFY | مصروفي</title>
+  <style>
+    :root { --bg:#070B14; --card:#0F172A; --border:#1E293B; --text:#F1F5F9; --muted:#94A3B8; --accent:#14B8A6; --gold:#D4AF37; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:820px; margin:0 auto; padding:28px 18px 48px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:20px; border-bottom:1px solid var(--border); padding-bottom:16px; }
+    h1 { margin:0; font-size:1.55rem; color:var(--gold); }
+    nav a { color:var(--accent); text-decoration:none; margin-inline-start:14px; font-weight:600; font-size:0.95rem; }
+    nav a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:14px; }
+    h2 { margin:0 0 8px; font-size:1.1rem; color:var(--accent); }
+    p, li { color:var(--text); font-size:0.96rem; margin:6px 0; }
+    ul { padding-inline-start:20px; margin:6px 0; }
+    .meta { color:var(--muted); font-size:0.9rem; }
+    code { background:#1E293B; padding:2px 6px; border-radius:6px; font-size:0.9em; }
+    footer { margin-top:24px; color:var(--muted); font-size:0.88rem; text-align:center; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Privacy Policy — MASROFY | مصروفي</h1>
+        <div class="meta">Package: <code>com.masrofy.app</code> · Version: <code>1.0.6</code> (<code>versionCode = 7</code>) · Updated: 2026-12-28</div>
+      </div>
+      <nav>
+        <a href="privacy-ar.html">العربية</a>
+        <a href="delete-account-en.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>1. Core Principle (100% Local-First)</h2>
+      <p><strong>MASROFY | مصروفي</strong> is a personal expense manager designed to work locally on your device. All financial data (accounts, transactions, budgets, savings goals, monthly plans, and parsed SMS items) is stored <strong>encrypted inside a local <code>SQLCipher</code> database</strong> on your device only. It is never uploaded, sold, or shared with any third party.</p>
+      <p class="meta">Hosted Policy URL: <code>[PRIVACY_POLICY_URL]</code></p>
+    </section>
+
+    <section class="card">
+      <h2>2. Data Handled by the App</h2>
+      <ul>
+        <li><strong>Financial data (local only):</strong> Remains encrypted on-device and never leaves your phone.</li>
+        <li><strong>Optional Google Sign-In identity:</strong> If you choose Google Sign-In, your display name, email, and profile photo URI are used solely to show your identity and isolate your local data from other accounts on the same device. You can use all features as a <strong>local guest</strong> without signing in.</li>
+        <li><strong>Bank/Wallet SMS:</strong> The <strong>Google Play (<code>play</code>)</strong> build has zero SMS permissions and supports manual paste only. The sideload (<code>direct</code>) build parses SMS strictly on-device with explicit consent and review-before-save.</li>
+        <li><strong>No ads, no trackers:</strong> No advertising, analytics, or third-party tracking SDKs are included.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><code>INTERNET</code>: Used solely for optional Google Sign-In and loading your profile photo.</li>
+        <li><code>POST_NOTIFICATIONS</code>: Local reminders and budget alerts.</li>
+        <li><code>USE_BIOMETRIC</code>: Local biometric unlock.</li>
+        <li><code>READ_SMS</code> / <code>RECEIVE_SMS</code>: Included in the <code>direct</code> sideload flavor only — absent from the <code>play</code> flavor.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Security &amp; Per-User Isolation</h2>
+      <ul>
+        <li>Encrypted <code>SQLCipher</code> database using a 256-bit passphrase protected by <code>Android Keystore</code>.</li>
+        <li>Strict per-user isolation (separate encrypted DB file and preference namespace per account).</li>
+        <li><code>android:allowBackup="false"</code>, screenshot blocking (<code>FLAG_SECURE</code>), and <code>PIN</code>/biometric lock.</li>
+        <li>Manual <code>.masrofy</code> backups are password-encrypted (<code>AES-256-GCM</code> + <code>PBKDF2</code>).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Account &amp; Data Deletion</h2>
+      <p>You can permanently delete your account and all its local data anytime in-app: <strong>More → Delete Account &amp; Data</strong> (removes only that account without affecting other accounts on the device). See the <a href="delete-account-en.html">Account Deletion page</a> for full instructions and email contact details.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Contact</h2>
+      <p>For privacy inquiries only: <a href="mailto:mohamed.sab.mousa@gmail.com">mohamed.sab.mousa@gmail.com</a></p>
+    </section>
+
+    <footer>© 2026 MASROFY | مصروفي · <a href="delete-account-en.html">Account Deletion Policy</a> · <a href="privacy-ar.html">النسخة العربية</a></footer>
+  </div>
+</body>
+</html>

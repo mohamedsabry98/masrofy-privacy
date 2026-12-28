@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — MASROFY | مصروفي</title>
+  <style>
+    :root { --bg:#070B14; --card:#0F172A; --border:#1E293B; --text:#F1F5F9; --muted:#94A3B8; --accent:#14B8A6; --gold:#D4AF37; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    .wrap { max-width:820px; margin:0 auto; padding:28px 18px 48px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:20px; border-bottom:1px solid var(--border); padding-bottom:16px; }
+    h1 { margin:0; font-size:1.6rem; color:var(--gold); }
+    nav a { color:var(--accent); text-decoration:none; margin-inline-start:14px; font-weight:600; font-size:0.95rem; }
+    nav a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:14px; }
+    h2 { margin:0 0 8px; font-size:1.12rem; color:var(--accent); }
+    p, li { color:var(--text); font-size:0.96rem; margin:6px 0; }
+    ul { padding-inline-start:20px; margin:6px 0; }
+    .meta { color:var(--muted); font-size:0.9rem; }
+    code { background:#1E293B; padding:2px 6px; border-radius:6px; font-size:0.9em; direction:ltr; unicode-bidi:embed; }
+    footer { margin-top:24px; color:var(--muted); font-size:0.88rem; text-align:center; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>سياسة الخصوصية — MASROFY | مصروفي</h1>
+        <div class="meta">الحزمة: <code>com.masrofy.app</code> · الإصدار: <code>1.0.6</code> (<code>versionCode = 7</code>) · آخر تحديث: 2026-12-28</div>
+      </div>
+      <nav>
+        <a href="privacy-en.html">English</a>
+        <a href="delete-account-ar.html">حذف الحساب</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>1. المبدأ الأساسي (محلي 100%)</h2>
+      <p>تطبيق <strong>MASROFY | مصروفي</strong> لإدارة المصروفات الشخصية يعمل محليًا بالكامل على جهازك. تُخزَّن جميع بياناتك المالية (الحسابات، المعاملات، الميزانيات، أهداف الادخار، الخطط الشهرية، وتحليلات SMS) <strong>مشفَّرة داخل قاعدة بيانات <code>SQLCipher</code></strong> على جهازك فقط، ولا تُرفع ولا تُباع ولا تُشارك مع أي طرف ثالث.</p>
+      <p class="meta">رابط الصفحة المستضافة: <code>[PRIVACY_POLICY_URL]</code></p>
+    </section>
+
+    <section class="card">
+      <h2>2. البيانات التي يتعامل معها التطبيق</h2>
+      <ul>
+        <li><strong>البيانات المالية (محلية فقط):</strong> تبقى مشفَّرة على الجهاز ولا تغادره أبدًا.</li>
+        <li><strong>هوية Google الاختيارية:</strong> عند اختيار الدخول بحساب Google، يُستخدم الاسم والبريد الإلكتروني ورابط الصورة لإظهار هويتك وعزل بياناتك عن أي حساب آخر على نفس الجهاز. يمكنك استخدام التطبيق كاملًا كـ <strong>زائر محلي</strong> بدون تسجيل دخول.</li>
+        <li><strong>رسائل SMS البنكية:</strong> نسخة <strong>Google Play (<code>play</code>)</strong> خالية تمامًا من أذونات SMS وتعتمد على اللصق اليدوي فقط. نسخة التثبيت المباشر (<code>direct</code>) تحلّل الرسائل محليًا فقط بموافقتك الصريحة مع المراجعة قبل الحفظ.</li>
+        <li><strong>لا إعلانات ولا تتبّع:</strong> لا يحتوي التطبيق على إعلانات أو أدوات تحليلات أو تتبّع من أطراف ثالثة.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. الأذونات</h2>
+      <ul>
+        <li><code>INTERNET</code>: لتسجيل الدخول الاختياري بحساب Google وعرض صورة الحساب فقط.</li>
+        <li><code>POST_NOTIFICATIONS</code>: للتنبيهات والتذكيرات المحلية.</li>
+        <li><code>USE_BIOMETRIC</code>: لفتح قفل التطبيق بالبصمة محليًا.</li>
+        <li><code>READ_SMS</code> / <code>RECEIVE_SMS</code>: في نسخة <code>direct</code> فقط — غير موجودة في نسخة <code>play</code>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. الأمان وعزل الحسابات</h2>
+      <ul>
+        <li>تشفير <code>SQLCipher</code> بمفتاح 256-bit محمي داخل <code>Android Keystore</code>.</li>
+        <li>عزل كامل لكل حساب (ملف قاعدة بيانات مشفَّر وتفضيلات منفصلة لكل مستخدم).</li>
+        <li><code>android:allowBackup="false"</code> ومنع لقطات الشاشة (<code>FLAG_SECURE</code>) وقفل <code>PIN</code>/البصمة.</li>
+        <li>النسخ الاحتياطي اليدوي <code>.masrofy</code> مشفَّر بكلمة مرورك (<code>AES-256-GCM</code> + <code>PBKDF2</code>).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. حذف الحساب والبيانات</h2>
+      <p>يمكنك حذف حسابك وجميع بياناته المحلية نهائيًا في أي وقت من داخل التطبيق: <strong>المزيد ← حذف الحساب وبياناته نهائيًا</strong> (يُحذف هذا الحساب فقط دون المساس بأي حساب آخر على الجهاز). لمزيد من التفاصيل وطلبات الدعم بالبريد راجع <a href="delete-account-ar.html">صفحة حذف الحساب</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. التواصل</h2>
+      <p>للاستفسارات المتعلقة بالخصوصية فقط: <a href="mailto:mohamed.sab.mousa@gmail.com">mohamed.sab.mousa@gmail.com</a></p>
+    </section>
+
+    <footer>© 2026 MASROFY | مصروفي · <a href="delete-account-ar.html">سياسة حذف الحساب</a> · <a href="privacy-en.html">English Privacy Policy</a></footer>
+  </div>
+</body>
+</html>

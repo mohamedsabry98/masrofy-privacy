@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حذف الحساب والبيانات — MASROFY | مصروفي</title>
+  <style>
+    :root { --bg:#070B14; --card:#0F172A; --border:#1E293B; --text:#F1F5F9; --muted:#94A3B8; --accent:#14B8A6; --gold:#D4AF37; --danger:#EF4444; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    .wrap { max-width:820px; margin:0 auto; padding:28px 18px 48px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:20px; border-bottom:1px solid var(--border); padding-bottom:16px; }
+    h1 { margin:0; font-size:1.55rem; color:var(--gold); }
+    nav a { color:var(--accent); text-decoration:none; margin-inline-start:14px; font-weight:600; font-size:0.95rem; }
+    nav a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:14px; }
+    h2 { margin:0 0 8px; font-size:1.12rem; color:var(--accent); }
+    .warn { border-color:rgba(239,68,68,.5); }
+    p, li { color:var(--text); font-size:0.96rem; margin:6px 0; }
+    ol, ul { padding-inline-start:22px; margin:6px 0; }
+    .meta { color:var(--muted); font-size:0.9rem; }
+    code { background:#1E293B; padding:2px 6px; border-radius:6px; font-size:0.9em; direction:ltr; unicode-bidi:embed; }
+    footer { margin-top:24px; color:var(--muted); font-size:0.88rem; text-align:center; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>حذف الحساب والبيانات — MASROFY | مصروفي</h1>
+        <div class="meta">الحزمة: <code>com.masrofy.app</code> · الإصدار: <code>1.0.6</code> (<code>versionCode = 7</code>) · آخر تحديث: 2026-12-28</div>
+      </div>
+      <nav>
+        <a href="delete-account-en.html">English</a>
+        <a href="privacy-ar.html">سياسة الخصوصية</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>1. الحذف الفوري من داخل التطبيق (موصى به)</h2>
+      <p>لأن جميع بيانات تطبيق <strong>MASROFY | مصروفي</strong> تُخزَّن محليًا ومشفَّرة على جهازك فقط، يمكنك حذف حسابك وبياناته فورًا وبشكل دائم عبر الخطوات التالية:</p>
+      <ol>
+        <li>افتح تطبيق <strong>MASROFY | مصروفي</strong> وسجّل الدخول إلى الحساب الذي تريد حذفه.</li>
+        <li>انتقل إلى تبويب <strong>المزيد</strong>.</li>
+        <li>اضغط على <strong>حذف الحساب وبياناته نهائيًا</strong> أسفل بطاقة الحساب.</li>
+        <li>أكّد الحذف من رسالة التأكيد.</li>
+      </ol>
+      <ul>
+        <li><strong>ما يتم حذفه نهائيًا:</strong> ملف قاعدة البيانات المشفَّرة <code>SQLCipher</code> الخاص بهذا الحساب فقط (مع ملفات <code>-wal</code> و<code>-shm</code>)، جميع تفضيلات <code>DataStore</code> المعزولة لهذا الحساب، وجلسة الدخول النشطة.</li>
+        <li><strong>ما لا يتأثر:</strong> أي حسابات أخرى محفوظة على نفس الجهاز تبقى معزولة وسليمة 100%، وكذلك الإعدادات العامة للجهاز (اللغة، المظهر، قفل الأمان).</li>
+      </ul>
+    </section>
+
+    <section class="card warn">
+      <h2>2. الحذف عبر البريد الإلكتروني (لطلبات الدعم)</h2>
+      <p>إذا تعذّر عليك الوصول إلى التطبيق أو كان لديك استفسار عن حذف البيانات، يمكنك التواصل معنا فقط عبر البريد:</p>
+      <p><strong>بريد الدعم:</strong> <a href="mailto:mohamed.sab.mousa@gmail.com?subject=MASROFY%20Account%20Deletion%20Support">mohamed.sab.mousa@gmail.com</a></p>
+      <p class="meta">ملاحظة مهمة للشفافية: التطبيق لا يحتفظ بأي نسخة من بياناتك المالية على أي خادم سحابي. لذلك لحذف البيانات المالية المحلية بالكامل من جهازك يجب استخدام خيار الحذف داخل التطبيق أو مسح بيانات التطبيق/إلغاء تثبيته من إعدادات نظام Android.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. الاحتفاظ بالبيانات بعد الحذف</h2>
+      <p>لا يتم الاحتفاظ بأي بيانات مالية أو شخصية بعد تنفيذ الحذف داخل التطبيق؛ يُمسح ملف قاعدة البيانات وتفضيلات الحساب فورًا ولا يمكن التراجع عن الحذف (ما لم تكن قد احتفظت بنسخة احتياطية يدوية مشفَّرة <code>.masrofy</code> على مسؤوليتك).</p>
+    </section>
+
+    <footer>© 2026 MASROFY | مصروفي · <a href="privacy-ar.html">سياسة الخصوصية</a> · <a href="delete-account-en.html">English Deletion Guide</a></footer>
+  </div>
+</body>
+</html>
